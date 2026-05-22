@@ -1,0 +1,317 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, 'Segoe UI', 'Inter', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background: linear-gradient(145deg, #eef5ff 0%, #d9eaff 100%);
+    min-height: 100vh;
+    padding: 2rem 1.5rem;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid rgba(100, 150, 200, 0.3);
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, #1f4e6e, #3178a0);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    letter-spacing: -0.3px;
+}
+
+.admin-link {
+    background: #ffffffcc;
+    backdrop-filter: blur(4px);
+    padding: 0.5rem 1.2rem;
+    border-radius: 40px;
+    font-weight: 500;
+    color: #2c6e9e;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: 1px solid #bdd8f0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+}
+
+.admin-link:hover {
+    background: white;
+    border-color: #7aa9cf;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.05);
+    transform: translateY(-1px);
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.game-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(2px);
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px -12px rgba(0, 20, 40, 0.15);
+    transition: all 0.25s ease;
+    border: 1px solid rgba(255,255,255,0.6);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.game-card:hover {
+    transform: translateY(-6px);
+    background: white;
+    box-shadow: 0 25px 35px -14px rgba(30, 80, 120, 0.25);
+    border-color: #cae3fc;
+}
+
+.card-img {
+    height: 160px;
+    background: linear-gradient(125deg, #bbd4f0, #d8eaff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    color: #2c5a7a;
+}
+
+.card-content {
+    padding: 1.4rem 1.3rem 1.6rem;
+}
+
+.game-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1e4663;
+    margin-bottom: 0.6rem;
+    letter-spacing: -0.3px;
+}
+
+.game-genre {
+    display: inline-block;
+    background: #e3f0fa;
+    padding: 0.2rem 0.9rem;
+    border-radius: 40px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #2a6b96;
+    margin-bottom: 1rem;
+}
+
+.game-short-reason {
+    font-size: 0.9rem;
+    color: #2c4c6e;
+    line-height: 1.4;
+    opacity: 0.85;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.detail-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 2rem;
+    padding: 2rem 2rem 2.5rem;
+    box-shadow: 0 20px 35px -15px rgba(0,0,0,0.1);
+    border: 1px solid white;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    text-decoration: none;
+    color: #2a6f9c;
+    font-weight: 500;
+    background: #eef3fc;
+    padding: 0.3rem 1rem;
+    border-radius: 30px;
+    transition: 0.2s;
+}
+
+.back-link:hover {
+    background: #deeaf8;
+}
+
+.detail-title {
+    font-size: 2.3rem;
+    font-weight: 700;
+    color: #15455e;
+    margin-bottom: 0.6rem;
+}
+
+.detail-genre {
+    background: #d6e9ff;
+    padding: 0.3rem 1rem;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 1.8rem;
+    font-weight: 500;
+    color: #1b5a81;
+}
+
+.detail-description {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: #1b3b4f;
+    margin-bottom: 2rem;
+    white-space: pre-wrap;
+    background: #f0f7fe;
+    padding: 1.2rem;
+    border-radius: 1.2rem;
+}
+
+.detail-reason {
+    background: #eef2fa;
+    border-left: 6px solid #4797c7;
+    padding: 1.2rem 1.5rem;
+    border-radius: 1rem;
+    color: #1a4b6e;
+    font-style: normal;
+    font-weight: 500;
+}
+
+.detail-reason strong {
+    color: #0f3e58;
+}
+
+/*ADMINN---*/
+.admin-panel {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: rgba(253, 253, 255, 0.96);
+    border-radius: 2rem;
+    padding: 2rem;
+    box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #c2d9ef;
+    padding-bottom: 1rem;
+}
+
+.form-card {
+    background: #f9feff;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    margin-bottom: 2.2rem;
+    box-shadow: 0 5px 12px #cbdbe6;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    font-weight: 600;
+    color: #215c84;
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    border: 1px solid #bdd6ec;
+    border-radius: 1.2rem;
+    font-size: 1rem;
+    background: white;
+    transition: 0.2s;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #4292c2;
+    box-shadow: 0 0 0 3px rgba(66,146,194,0.2);
+}
+
+button {
+    background: #367ea6;
+    border: none;
+    padding: 0.65rem 1.6rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: 0.15s;
+    font-size: 0.9rem;
+}
+
+button:hover {
+    background: #26648b;
+    transform: scale(0.97);
+}
+
+.delete-btn {
+    background: #c97e5f;
+}
+.delete-btn:hover {
+    background: #b45f3e;
+}
+.edit-btn {
+    background: #5196b9;
+}
+.games-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffffc9;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+.games-table th, .games-table td {
+    text-align: left;
+    padding: 0.9rem;
+    border-bottom: 1px solid #cde1f0;
+}
+.games-table th {
+    background: #e9f2fa;
+    color: #1c5379;
+}
+.table-actions {
+    display: flex;
+    gap: 0.6rem;
+}
+.small-btn {
+    padding: 0.3rem 0.9rem;
+    font-size: 0.75rem;
+}
+.empty-msg {
+    text-align: center;
+    padding: 2rem;
+    color: #567e9c;
+}
+.home-link {
+    background: #eef3fc;
+    padding: 0.4rem 1.2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    color: #1b6b97;
+}
+.danger-btn {
+    background: #bb7a60;
+}
